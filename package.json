@@ -1,0 +1,9 @@
+{
+  "name": "technokhan-consignment-fifo",
+  "version": "0.1.0",
+  "type": "module",
+  "exports": "./consignment-layers.ts",
+  "engines": { "node": ">=22.18.0" },
+  "scripts": { "test": "node --test" },
+  "license": "MIT"
+}
